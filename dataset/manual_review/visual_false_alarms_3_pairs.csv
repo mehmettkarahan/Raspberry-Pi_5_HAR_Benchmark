@@ -1,0 +1,4 @@
+image_a,image_b,decision
+train/fighting/Image_11187.jpg,validation/fighting/Image_4709.jpg,false_positive_manual_review
+train/laughing/Image_2104.jpg,validation/laughing/Image_9834.jpg,false_positive_manual_review
+test/calling/Image_10936.jpg,validation/laughing/Image_9958.jpg,false_positive_manual_review

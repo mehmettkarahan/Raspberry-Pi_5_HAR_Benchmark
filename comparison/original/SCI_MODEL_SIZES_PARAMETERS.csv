@@ -1,0 +1,7 @@
+Model,N_seeds,Number_of_Parameters_M,Model_Size_Keras_MB_mean_SD,Model_Size_TFLite_FP32_MB_mean_SD,All_TFLite_verified,Complete_3_seed
+MobileNetV2,3,2.2772,9.859 +/- 0.000,8.971 +/- 0.000,True,True
+MobileNetV3Small,3,0.94778,4.436 +/- 0.000,3.798 +/- 0.000,True,True
+MobileNetV3Large,3,3.01077,12.853 +/- 0.000,11.990 +/- 0.000,True,True
+EfficientNetB0,3,4.06879,17.282 +/- 0.000,16.149 +/- 0.000,True,True
+EfficientNetV2B0,3,5.93853,24.874 +/- 0.000,23.533 +/- 0.000,True,True
+NASNetMobile,3,4.28557,20.041 +/- 0.000,17.245 +/- 0.000,True,True

@@ -1,0 +1,14 @@
+{
+  "between_seeds": "2->3",
+  "fixed_idle_wait_s": 60.000079699995695,
+  "temperature_before_rest_c": 65.0,
+  "temperature_after_fixed_rest_c": 54.55,
+  "cooldown_check": {
+    "initial_temp_c": 54.55,
+    "start_temp_c": 54.55,
+    "target_c": 60.0,
+    "target_met": true,
+    "wait_s": 4.6298373490571976e-07
+  },
+  "notes": "No intentional TensorFlow training/inference during sleep interval. Additional passive cooling attempted if >60C; inference is separately temperature-standardized per model."
+}

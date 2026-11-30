@@ -1,0 +1,17 @@
+{
+  "samples": 6,
+  "temp_min_c": 61.15,
+  "temp_mean_c": 65.36666666666667,
+  "temp_max_c": 67.75,
+  "arm_mhz_min": 2400.02048,
+  "arm_mhz_mean": 2400.0260266666664,
+  "arm_mhz_max": 2400.03712,
+  "observed_current_undervoltage": false,
+  "observed_current_frequency_capped": false,
+  "observed_current_throttling": false,
+  "observed_current_soft_temperature_limit": false,
+  "baseline_get_throttled_hex": "0x0",
+  "final_get_throttled_hex": "0x0",
+  "new_historical_throttling_bits_hex": "0x0",
+  "throttling_evaluation_note": "get_throttled has historical latch bits; inspect samples, baseline, and clock frequency"
+}

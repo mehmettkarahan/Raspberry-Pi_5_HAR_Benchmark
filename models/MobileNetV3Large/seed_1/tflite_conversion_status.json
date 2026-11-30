@@ -1,0 +1,14 @@
+{
+  "tflite_status": "verified",
+  "tflite_file_mb": 11.989964,
+  "tflite_probability_max_abs_diff": 2.682209014892578e-06,
+  "tflite_prediction_agreement": 1.0,
+  "tflite_test_sample_n": 30,
+  "tflite_model_fps": 104.0564520484618,
+  "tflite_stored_image_e2e_fps": 81.27137688553252,
+  "tflite_latency_mean_ms": 9.610168137716958,
+  "tflite_latency_p95_ms": 9.763602603925392,
+  "tflite_inference_temp_max_c": 63.9,
+  "tflite_current_throttling_observed": false,
+  "tflite_conversion_route": "keras_direct"
+}

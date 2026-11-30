@@ -1,0 +1,34 @@
+{
+  "timestamp_utc": "2026-11-13T10:52:34.887847+00:00",
+  "platform": "Linux-6.12.93+rpt-rpi-2712-aarch64-with-glibc2.36",
+  "python": "3.11.2 (main, Apr  8 2026, 01:58:00) [GCC 12.2.0]",
+  "tensorflow": "2.21.0",
+  "keras": "3.15.1",
+  "numpy": "2.4.6",
+  "pandas": "3.1.1",
+  "logical_cpus": 4,
+  "ram_total_gb": 8.455,
+  "visible_gpu_devices": [],
+  "cpu_intra_threads": 4,
+  "cpu_inter_threads": 2,
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "input_layout": "existing_Desktop_har_train_validation_test_15_class_folders",
+  "image_dtype": "float32",
+  "seed_values": [
+    1,
+    2,
+    3
+  ],
+  "cooling_configuration_reported": null,
+  "ambient_temperature_c_measured": null,
+  "power_meter": null,
+  "protocol_fingerprint": "7641882998a816ae0ca8d6297d4c62b27855627acd0100237a20107fea7fe341",
+  "data_fingerprint": "0a234072a6c3cc12a83c8ff60ecfaa540208db7fc2262ce039b20aeac5327681",
+  "workload": "CPU-only TF float32 static image classification",
+  "vcgencmd_version": "2025/05/08 15:13:17 \nCopyright (c) 2012 Broadcom\nversion 69471177 (release) (embedded)",
+  "lscpu": "Architecture:                            aarch64\nCPU op-mode(s):                          32-bit, 64-bit\nByte Order:                              Little Endian\nCPU(s):                                  4\nOn-line CPU(s) list:                     0-3\nVendor ID:                               ARM\nModel name:                              Cortex-A76\nModel:                                   1\nThread(s) per core:                      1\nCore(s) per cluster:                     4\nSocket(s):                               -\nCluster(s):                              1\nStepping:                                r4p1\nCPU(s) scaling MHz:                      100%\nCPU max MHz:                             2400,0000\nCPU min MHz:                             1500,0000\nBogoMIPS:                                108,00\nFlags:                                   fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nL1d cache:                               256 KiB (4 instances)\nL1i cache:                               256 KiB (4 instances)\nL2 cache:                                2 MiB (4 instances)\nL3 cache:                                2 MiB (1 instance)\nNUMA node(s):                            8\nNUMA node0 CPU(s):                       0-3\nNUMA node1 CPU(s):                       0-3\nNUMA node2 CPU(s):                       0-3\nNUMA node3 CPU(s):                       0-3\nNUMA node4 CPU(s):                       0-3\nNUMA node5 CPU(s):                       0-3\nNUMA node6 CPU(s):                       0-3\nNUMA node7 CPU(s):                       0-3\nVulnerability Gather data sampling:      Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; CSV2, BHB\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected\nVulnerability indirect target selection: Not affected\nVulnerability itlb multihit:             Not affected"
+}

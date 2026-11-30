@@ -1,0 +1,16 @@
+,calling,clapping,cycling,dancing,drinking,eating,fighting,hugging,laughing,listening_to_music,running,sitting,sleeping,texting,using_laptop
+calling,59,2,0,2,4,1,1,4,3,17,1,8,1,7,14
+clapping,7,71,0,3,5,4,5,11,9,2,0,4,1,2,1
+cycling,0,0,125,0,0,0,0,0,0,0,1,0,0,0,0
+dancing,1,6,0,96,0,0,8,0,1,4,7,1,0,0,1
+drinking,4,2,0,1,104,3,2,2,3,2,0,1,0,1,1
+eating,3,3,0,0,7,108,0,0,0,0,0,1,0,1,2
+fighting,1,1,0,9,1,0,91,5,0,0,9,0,3,1,0
+hugging,4,0,0,0,1,1,2,93,5,4,0,2,6,2,3
+laughing,5,4,0,0,9,3,0,8,83,4,0,2,3,2,2
+listening_to_music,10,2,0,0,3,1,0,7,9,69,1,1,6,10,7
+running,0,0,0,3,1,0,7,5,1,1,107,1,0,0,0
+sitting,8,6,0,4,3,10,2,9,0,2,1,67,2,1,11
+sleeping,1,0,0,0,0,0,6,3,2,1,1,5,91,0,4
+texting,5,4,0,0,10,3,0,11,2,12,2,4,2,60,9
+using_laptop,10,1,0,0,2,0,0,3,0,1,0,9,0,0,99
